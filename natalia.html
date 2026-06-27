@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natalia Turan | Private English Lessons</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Lobster for headlines, Plus Jakarta Sans for body -->
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        lobster: ['"Lobster"', 'cursive'],
+                    },
+                    colors: {
+                        baseBg: '#d5e4d9',
+                        headlineBlue: '#1b4557',
+                        accentGreen: '#95b188',
+                        charcoal: '#2D3748'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        /* Custom Abstract Organic Shapes */
+        .blob-1 { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+        .blob-2 { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+        .blob-3 { border-radius: 50% 50% 40% 60% / 40% 60% 50% 50%; }
+        .blob-4 { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+    </style>
+</head>
+<body class="bg-baseBg text-charcoal antialiased relative z-0">
+
+    <!-- Global Abstract Background Shapes -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+        <!-- Top right accent -->
+        <div class="absolute -top-32 -right-32 w-96 h-96 bg-accentGreen/30 blur-2xl blob-1 transform rotate-12 opacity-80"></div>
+        <!-- Middle left highlight -->
+        <div class="absolute top-1/3 -left-40 w-[500px] h-[500px] bg-white/40 blur-3xl blob-2 opacity-60"></div>
+        <!-- Bottom right deep blue subtle blob -->
+        <div class="absolute top-2/3 -right-20 w-80 h-80 bg-headlineBlue/10 blur-3xl blob-3"></div>
+        <!-- Bottom left accent -->
+        <div class="absolute -bottom-40 -left-20 w-[600px] h-[600px] bg-accentGreen/20 blur-3xl blob-4 opacity-70"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="fixed w-full bg-baseBg/80 backdrop-blur-md z-50 border-b border-accentGreen/30">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-lobster text-3xl text-headlineBlue tracking-wide">Natalia Turan.</a>
+            <div class="hidden lg:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-headlineBlue transition text-gray-700">About</a>
+                <a href="#methods" class="hover:text-headlineBlue transition text-gray-700">My Methods</a>
+                <a href="#placement" class="hover:text-headlineBlue transition text-gray-700">Placement Test</a>
+                <a href="#blog" class="hover:text-headlineBlue transition text-gray-700">Blog</a>
+                <a href="#pricing" class="hover:text-headlineBlue transition text-gray-700">Pricing</a>
+            </div>
+            <a href="#contact" class="px-5 py-2.5 bg-accentGreen text-headlineBlue text-sm rounded-none font-bold hover:bg-headlineBlue hover:text-white transition shadow-sm">
+                Book a Lesson
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28 container mx-auto px-6 flex flex-col md:flex-row items-center text-center md:text-left min-h-[90vh] relative z-10">
+        <div class="md:w-1/2 flex flex-col items-center md:items-start order-2 md:order-1 mt-12 md:mt-0">
+            <span class="px-4 py-1.5 bg-white/80 backdrop-blur-sm text-headlineBlue rounded-none border border-accentGreen text-sm font-bold mb-6 tracking-wide uppercase shadow-sm">
+                Private Online Tutoring
+            </span>
+            <h1 class="font-lobster text-5xl md:text-7xl text-headlineBlue leading-[1.2] mb-6 relative">
+                Speak English <br>
+                <span class="text-accentGreen drop-shadow-sm">Naturally & Confidently.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-lg leading-relaxed font-medium">
+                Personalized, 1-on-1 English lessons tailored to your goals, pace, and unique learning style.
+            </p>
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 w-full sm:w-auto">
+                <a href="#contact" class="px-8 py-4 bg-accentGreen text-headlineBlue font-bold text-lg hover:bg-headlineBlue hover:text-white transition shadow-lg text-center rounded-sm">
+                    Book a Trial Lesson
+                </a>
+                <a href="#about" class="px-8 py-4 bg-white/90 text-headlineBlue font-bold text-lg border border-accentGreen hover:bg-baseBg transition text-center rounded-sm shadow-sm">
+                    Learn More
+                </a>
+            </div>
+        </div>
+        <div class="md:w-1/2 flex justify-center order-1 md:order-2 w-full">
+            <!-- Square Photo Container without frame or background shape -->
+            <div class="relative w-64 h-64 md:w-96 md:h-96">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Natalia Turan" class="relative w-full h-full object-cover shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white/60 backdrop-blur-md relative z-10 border-y border-accentGreen/20">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="font-lobster text-4xl md:text-5xl text-headlineBlue mb-8">Hi, I'm Natalia Turan.</h2>
+            <p class="text-lg text-gray-700 mb-10 leading-relaxed font-medium">
+                Learning a new language shouldn't feel like a chore—it should be a bridge to new opportunities. With over 8 years of experience teaching English, I specialize in helping professionals, students, and everyday learners overcome their speaking anxiety and master the nuances of the English language. My approach is patient, practical, and entirely focused on what <em>you</em> need to succeed.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left relative z-10">
+                <div class="p-6 bg-white/80 backdrop-blur-sm border border-accentGreen/50 rounded-sm shadow-sm hover:-translate-y-1 transition transform duration-300">
+                    <div class="w-12 h-12 bg-accentGreen text-headlineBlue flex items-center justify-center mb-4 font-bold text-xl shadow-sm blob-2">✓</div>
+                    <h3 class="font-lobster text-2xl text-headlineBlue mb-2">Certified Instructor</h3>
+                    <p class="text-sm text-gray-700">TEFL/CELTA certified with years of experience across all fluency levels.</p>
+                </div>
+                <div class="p-6 bg-white/80 backdrop-blur-sm border border-accentGreen/50 rounded-sm shadow-sm hover:-translate-y-1 transition transform duration-300">
+                    <div class="w-12 h-12 bg-accentGreen text-headlineBlue flex items-center justify-center mb-4 font-bold text-xl shadow-sm blob-3">💼</div>
+                    <h3 class="font-lobster text-2xl text-headlineBlue mb-2">Business English</h3>
+                    <p class="text-sm text-gray-700">Specialized vocabulary for meetings, emails, and professional interviews.</p>
+                </div>
+                <div class="p-6 bg-white/80 backdrop-blur-sm border border-accentGreen/50 rounded-sm shadow-sm hover:-translate-y-1 transition transform duration-300">
+                    <div class="w-12 h-12 bg-accentGreen text-headlineBlue flex items-center justify-center mb-4 font-bold text-xl shadow-sm blob-1">🎯</div>
+                    <h3 class="font-lobster text-2xl text-headlineBlue mb-2">Custom Curriculum</h3>
+                    <p class="text-sm text-gray-700">No generic textbooks. Everything is tailored directly to your personal goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Methods Section -->
+    <section id="methods" class="py-24 relative z-10">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center mb-16">
+                <h2 class="font-lobster text-4xl md:text-5xl text-headlineBlue mb-4">My Methods</h2>
+                <p class="text-gray-700 font-medium text-lg">A dynamic, practical approach designed to make you fluent faster.</p>
+            </div>
+            
+            <div class="space-y-8">
+                <!-- Method 1 -->
+                <div class="bg-white/80 backdrop-blur-sm p-8 border border-accentGreen/30 flex flex-col md:flex-row items-start md:items-center gap-6 rounded-sm shadow-sm">
+                    <div class="w-16 h-16 shrink-0 bg-accentGreen text-headlineBlue flex items-center justify-center text-3xl shadow-md font-bold blob-4">🗣️</div>
+                    <div>
+                        <h3 class="font-lobster text-3xl text-headlineBlue mb-2">Communicative Approach</h3>
+                        <p class="text-gray-700">Grammar is important, but speaking is essential. My classes prioritize conversation, ensuring you spend the majority of our time actively producing the language rather than just listening to lectures.</p>
+                    </div>
+                </div>
+                <!-- Method 2 -->
+                <div class="bg-white/80 backdrop-blur-sm p-8 border border-accentGreen/30 flex flex-col md:flex-row items-start md:items-center gap-6 rounded-sm shadow-sm">
+                    <div class="w-16 h-16 shrink-0 bg-accentGreen text-headlineBlue flex items-center justify-center text-3xl shadow-md font-bold blob-1">🛠️</div>
+                    <div>
+                        <h3 class="font-lobster text-3xl text-headlineBlue mb-2">Task-Based Learning</h3>
+                        <p class="text-gray-700">We simulate real-world scenarios. Whether it's preparing for a job interview, writing a formal email, or ordering at a restaurant, you learn the exact vocabulary and structures needed for your daily life.</p>
+                    </div>
+                </div>
+                <!-- Method 3 -->
+                <div class="bg-white/80 backdrop-blur-sm p-8 border border-accentGreen/30 flex flex-col md:flex-row items-start md:items-center gap-6 rounded-sm shadow-sm">
+                    <div class="w-16 h-16 shrink-0 bg-accentGreen text-headlineBlue flex items-center justify-center text-3xl shadow-md font-bold blob-2">🌱</div>
+                    <div>
+                        <h3 class="font-lobster text-3xl text-headlineBlue mb-2">Constructive Feedback</h3>
+                        <p class="text-gray-700">Mistakes mean you are learning. I provide gentle, real-time error correction and comprehensive post-lesson notes so you can review your progress without feeling interrupted or discouraged during practice.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Test Section -->
+    <section id="placement" class="py-24 bg-white/50 backdrop-blur-lg relative z-10 border-y border-accentGreen/20">
+        <div class="container mx-auto px-6 max-w-4xl relative z-10 text-center">
+            <div class="p-10 md:p-14 bg-baseBg/90 backdrop-blur-md border border-accentGreen rounded-sm shadow-xl relative overflow-hidden">
+                <!-- Inner abstract shape -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-accentGreen/40 blur-xl blob-3"></div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-white/60 blur-xl blob-1"></div>
+                
+                <div class="relative z-10">
+                    <span class="inline-block px-4 py-1 bg-white text-headlineBlue border border-accentGreen text-xs font-bold mb-4 tracking-wide uppercase shadow-sm">
+                        Free Assessment
+                    </span>
+                    <h2 class="font-lobster text-4xl md:text-5xl text-headlineBlue mb-6">Not sure what your level is?</h2>
+                    <p class="text-lg text-gray-700 mb-8 max-w-2xl mx-auto font-medium leading-relaxed">
+                        Take my quick, free online placement test. It takes less than 15 minutes and covers grammar, vocabulary, and reading comprehension to help us find the perfect starting point for your lessons.
+                    </p>
+                    <a href="#" class="inline-block px-10 py-4 bg-headlineBlue text-white font-bold text-lg hover:bg-accentGreen hover:text-headlineBlue transition shadow-md rounded-sm">
+                        Start the Placement Test
+                    </a>
+                    <p class="text-sm text-gray-600 mt-4 font-medium">No registration required. Get your results instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-24 relative z-10">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="font-lobster text-4xl md:text-5xl text-headlineBlue mb-4">Latest Insights</h2>
+                <p class="text-gray-700 font-medium text-lg">Tips, tricks, and resources for mastering the English language.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="bg-white/90 backdrop-blur-sm border border-accentGreen/30 rounded-sm overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition transform hover:-translate-y-1 duration-300">
+                    <img src="https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?auto=format&fit=crop&w=800&q=80" alt="Blog Post" class="w-full h-56 object-cover border-b border-accentGreen/30">
+                    <div class="p-6 flex-grow flex flex-col">
+                        <span class="text-xs font-bold uppercase tracking-wider text-headlineBlue mb-2">Study Tips</span>
+                        <h3 class="font-lobster text-2xl text-headlineBlue mb-3">5 Ways to Overcome Speaking Anxiety</h3>
+                        <p class="text-gray-700 text-sm mb-6 flex-grow">Feeling nervous when speaking a new language is completely normal. Here are five practical tips to build your confidence...</p>
+                        <a href="#" class="inline-block text-headlineBlue font-bold border-b-2 border-accentGreen hover:text-accentGreen transition w-max pb-1">Read Article →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="bg-white/90 backdrop-blur-sm border border-accentGreen/30 rounded-sm overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition transform hover:-translate-y-1 duration-300">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Blog Post" class="w-full h-56 object-cover border-b border-accentGreen/30">
+                    <div class="p-6 flex-grow flex flex-col">
+                        <span class="text-xs font-bold uppercase tracking-wider text-headlineBlue mb-2">Business English</span>
+                        <h3 class="font-lobster text-2xl text-headlineBlue mb-3">Essential Phrasal Verbs for Meetings</h3>
+                        <p class="text-gray-700 text-sm mb-6 flex-grow">Stop relying on formal vocabulary and sound more like a native speaker by mastering these 10 common phrasal verbs used in the office.</p>
+                        <a href="#" class="inline-block text-headlineBlue font-bold border-b-2 border-accentGreen hover:text-accentGreen transition w-max pb-1">Read Article →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="bg-white/90 backdrop-blur-sm border border-accentGreen/30 rounded-sm overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition transform hover:-translate-y-1 duration-300">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="Blog Post" class="w-full h-56 object-cover border-b border-accentGreen/30">
+                    <div class="p-6 flex-grow flex flex-col">
+                        <span class="text-xs font-bold uppercase tracking-wider text-headlineBlue mb-2">Grammar</span>
+                        <h3 class="font-lobster text-2xl text-headlineBlue mb-3">Stop Translating Directly from Your Native Language</h3>
+                        <p class="text-gray-700 text-sm mb-6 flex-grow">Direct translation often leads to clunky sentences. Learn how to think in English to improve your fluency and speed.</p>
+                        <a href="#" class="inline-block text-headlineBlue font-bold border-b-2 border-accentGreen hover:text-accentGreen transition w-max pb-1">Read Article →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="px-8 py-3 bg-white/80 text-headlineBlue font-bold text-lg border border-headlineBlue hover:bg-headlineBlue hover:text-white transition text-center rounded-sm shadow-sm">
+                    View All Articles
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-white/60 backdrop-blur-lg border-t border-accentGreen/20 relative z-10">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="font-lobster text-4xl md:text-5xl text-headlineBlue mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-gray-700 font-medium text-lg">Choose the package that fits your schedule. All materials included.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Option 1 -->
+                <div class="p-8 bg-baseBg/80 backdrop-blur-sm border border-accentGreen flex flex-col rounded-sm shadow-sm">
+                    <h3 class="font-lobster text-3xl text-headlineBlue mb-2">Single Lesson</h3>
+                    <p class="text-gray-600 mb-6 flex-grow">Perfect for targeted practice, presentation prep, or a quick tune-up.</p>
+                    <div class="text-4xl font-bold text-headlineBlue mb-6">$40<span class="text-lg text-gray-500 font-normal">/hr</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-700 font-medium">
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> 60-minute session</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Personalized feedback</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Digital materials included</li>
+                    </ul>
+                    <a href="#contact" class="block w-full py-3 px-6 text-center bg-white text-headlineBlue font-bold border-2 border-accentGreen hover:bg-accentGreen transition rounded-sm">Select Plan</a>
+                </div>
+
+                <!-- Option 2 (Popular) -->
+                <div class="p-8 bg-headlineBlue text-white flex flex-col relative transform md:-translate-y-4 rounded-sm shadow-xl">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-accentGreen text-headlineBlue px-4 py-1 text-xs font-bold uppercase tracking-wide border border-headlineBlue shadow-md">
+                        Most Popular
+                    </div>
+                    <h3 class="font-lobster text-3xl text-white mb-2">5-Lesson Bundle</h3>
+                    <p class="text-gray-300 mb-6 flex-grow">Build momentum and see consistent progress over a few weeks.</p>
+                    <div class="text-4xl font-bold mb-6 text-white">$185<span class="text-lg text-accentGreen font-normal">/total</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-200 font-medium">
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Five 60-minute sessions</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Customized curriculum</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Vocabulary flashcards</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Priority scheduling</li>
+                    </ul>
+                    <a href="#contact" class="block w-full py-3 px-6 text-center bg-accentGreen text-headlineBlue font-bold hover:bg-white transition rounded-sm shadow-md">Select Plan</a>
+                </div>
+
+                <!-- Option 3 -->
+                <div class="p-8 bg-baseBg/80 backdrop-blur-sm border border-accentGreen flex flex-col rounded-sm shadow-sm">
+                    <h3 class="font-lobster text-3xl text-headlineBlue mb-2">10-Lesson Mastery</h3>
+                    <p class="text-gray-600 mb-6 flex-grow">The best value for long-term fluency and deep language learning.</p>
+                    <div class="text-4xl font-bold text-headlineBlue mb-6">$350<span class="text-lg text-gray-500 font-normal">/total</span></div>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-700 font-medium">
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Ten 60-minute sessions</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Full proficiency assessment</li>
+                        <li class="flex items-center gap-2"><span class="text-accentGreen font-bold">✓</span> Offline messaging support</li>
+                    </ul>
+                    <a href="#contact" class="block w-full py-3 px-6 text-center bg-white text-headlineBlue font-bold border-2 border-accentGreen hover:bg-accentGreen transition rounded-sm">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Form -->
+    <section id="contact" class="py-24 bg-headlineBlue text-white relative z-10 overflow-hidden">
+        <!-- Abstract shape in footer -->
+        <div class="absolute -bottom-20 -right-20 w-[400px] h-[400px] bg-accentGreen/10 blur-3xl blob-2 pointer-events-none"></div>
+        
+        <div class="container mx-auto px-6 max-w-5xl relative z-10">
+            <div class="flex flex-col md:flex-row gap-16">
+                <!-- Contact Info -->
+                <div class="md:w-5/12">
+                    <h2 class="font-lobster text-4xl md:text-5xl text-accentGreen mb-6">Ready to start? Let's talk.</h2>
+                    <p class="text-gray-300 mb-8 font-medium">
+                        Fill out the form to book your trial lesson or ask any questions you might have. I usually reply within 24 hours.
+                    </p>
+                    <div class="space-y-4 font-medium">
+                        <div class="flex items-center gap-4 text-baseBg">
+                            <span class="text-accentGreen">✉️</span> hello@nataliaturan.com
+                        </div>
+                        <div class="flex items-center gap-4 text-baseBg">
+                            <span class="text-accentGreen">📍</span> Online via Zoom / Google Meet
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="md:w-7/12 bg-white/95 text-headlineBlue p-8 shadow-lg border-t-4 border-accentGreen rounded-sm">
+                    <form action="#" method="POST" class="space-y-5">
+                        <div>
+                            <label class="block text-sm font-bold text-headlineBlue mb-1">Your Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accentGreen focus:ring-1 focus:ring-accentGreen bg-baseBg/30 rounded-sm" placeholder="Jane Doe">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-headlineBlue mb-1">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accentGreen focus:ring-1 focus:ring-accentGreen bg-baseBg/30 rounded-sm" placeholder="jane@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-headlineBlue mb-1">Current English Level</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accentGreen focus:ring-1 focus:ring-accentGreen bg-baseBg/30 rounded-sm">
+                                <option>Beginner (A1-A2)</option>
+                                <option>Intermediate (B1-B2)</option>
+                                <option>Advanced (C1-C2)</option>
+                                <option>Not sure</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-headlineBlue mb-1">What are your goals?</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-accentGreen focus:ring-1 focus:ring-accentGreen bg-baseBg/30 rounded-sm" placeholder="Tell me a bit about why you want to learn..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-accentGreen text-headlineBlue font-bold text-lg hover:bg-headlineBlue hover:text-white transition shadow-md border border-accentGreen rounded-sm">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="mt-20 pt-8 border-t border-accentGreen/30 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm font-medium">
+                <p>&copy; 2026 Natalia Turan. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-accentGreen transition">LinkedIn</a>
+                    <a href="#" class="hover:text-accentGreen transition">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
